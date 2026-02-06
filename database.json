@@ -1,0 +1,20 @@
+{
+  "users": {},
+  "stocks": {
+    "WATER": {
+      "name": "شركة المياه",
+      "price": 5034,
+      "available": 100
+    },
+    "ELECTRIC": {
+      "name": "شركة الكهرباء",
+      "price": 9999,
+      "available": 100
+    },
+    "TELECOM": {
+      "name": "شركة الاتصالات",
+      "price": 2006,
+      "available": 100
+    }
+  }
+}
